@@ -12,7 +12,8 @@ def free_hours(day):
         "Wed": 2,
         "Thu": 1,
         "Fri": 0,
-        "Sat": 3
+        "Sat": 3,
+        "Sun": 0
     }
     return timetable[day]
 
@@ -20,7 +21,7 @@ def free_hours(day):
 plan = {}
 remaining = GOAL
 
-for day in ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]:
+for day in ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]:
     if remaining == 0:
         break
     free=free_hours(day)
